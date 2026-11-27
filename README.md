@@ -4,7 +4,7 @@ I'm a Dartmouth student studying at the intersection of CS, Math, & Economics. I
 
 I'm a 5x debate national & state champion/runner-up, Coolidge Senator, and prev. erased $1M+ in medical debt for ~1k Texan families while in HS 
 
-Currently interested in: ML, full-stack, quantitative finance, and economic policy
+Currently interested in: ML, full-stack, technical PM, quantitative finance, and economic policy
 
 ### Connect
 - Website: https://oceanray1.github.io/Roshan-Realm/
